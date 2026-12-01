@@ -77,7 +77,7 @@ position: the XPath documentation.
 
 ## Tests
 
-- `brittle-bare test/*.test.js` (Bare installed): the query, step by step: names, filters, positions, functions, where it stops, async children and documents; select, exact or matched; each test by its name in [test/](test/).
+- `brittle-bare test/*.test.js` (Bare installed): the query, step by step: names, filters, positions, functions, where it stops, async children and documents; select, exact or matched; the `XPathRequest`, its slices fetched as it is read, its history, made through `make`; each test by its name in [test/](test/).
 
 ## The request
 
@@ -109,7 +109,8 @@ stored, changes no reader.
   request, `{ query, mode, layer, ascending }` (`ascending`: a topic
   from its earliest on; when not said, from its latest back);
   `options.physical` its storage's structure type (a plain tree when
-  none); `next`, `took` and `address` the structure type's
+  none), `options.fixed` the moment it is fixed at where it is known
+  already (no `fix` then); `next`, `took` and `address` the structure type's
   (`mycelium-xpath-physical`); `run(text)` a physical query executed;
   `observe(entry, fn, measured)` each physical query run through it, its
   entry's facts to log, `measured(ms)` its time; `refOf(node)` a node as
