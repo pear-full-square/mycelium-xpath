@@ -33,3 +33,9 @@ Shared by the tests, not a test itself.
 - select: * steps
 - select: exact by default, match for the boundary
 - async children
+
+## `request.test.js`
+
+- XPathRequest: made, nothing read; its slices fetched as the reading needs them
+- XPathRequest: fixed first, by its own queries; read to its end; observed and measured
+- XPathRequest: its references and its stops as its maker gives them
